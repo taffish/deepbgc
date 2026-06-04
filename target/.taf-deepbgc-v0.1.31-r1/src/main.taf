@@ -1,0 +1,2 @@
+<taf-app:container:ghcr.io/taffish/deepbgc:0.1.31-r1$@[docker/podman: --platform linux/amd64 -e DEEPBGC_DOWNLOADS_DIR -e DEEPBGC_DATA_RELEASE_VERSION][apptainer: --env DEEPBGC_DOWNLOADS_DIR --env DEEPBGC_DATA_RELEASE_VERSION]>
+deepbgc ::*ARGV*::
