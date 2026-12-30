@@ -8,6 +8,10 @@ DeepBGC annotates genomic regions and summarizes predicted gene clusters.
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+DeepBGC 0.1.31 includes the `deepbgc` command with support for `hmmlearn`. Production models and Pfam data are separate, and the `download` subcommand retrieves them over the network.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
